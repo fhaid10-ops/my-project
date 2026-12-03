@@ -32,11 +32,7 @@ function amountExamplesLabel(jobCategory) {
 function rateForCategory(jobCategory) {
   return (
     CONFIG.jobCategories?.[jobCategory]?.interestRate ||
-    (jobCategory === "military"
-      ? 18.5
-      : jobCategory === "private"
-        ? 15.5
-        : 13)
+    (jobCategory === "military" ? 18.5 : 15.5)
   );
 }
 

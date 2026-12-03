@@ -72,13 +72,13 @@ check("مثال العميل: 10000 مدني بدون عقاري والتزام 
     commitments: 3500,
     realEstateType: "none",
   });
-  // max from 1000 at 13% = floor(1000/0.0275)=36363
+  // max from 1000 at 15.5% = floor(1000/0.0295833...)=33802
   assert.ok(offer.ok);
-  assert.strictEqual(offer.data.maxAmount, 36363);
-  assert.strictEqual(offer.data.surplus, 36363 - 10000);
+  assert.strictEqual(offer.data.maxAmount, 33802);
+  assert.strictEqual(offer.data.surplus, 33802 - 10000);
 });
 
-check("مثال المطابقة مع 1500 متبقي → فائض 44545", () => {
+check("مثال المطابقة مع 1500 متبقي → فائض 40704", () => {
   // التزامات 3000 حتى يبقى 1500 من 45%
   const offer = calculateDebtPurchaseOffer({
     debtAmount: 10000,
@@ -89,8 +89,8 @@ check("مثال المطابقة مع 1500 متبقي → فائض 44545", () =>
   });
   assert.ok(offer.ok);
   assert.strictEqual(offer.data.monthlyCapacity, 1500);
-  assert.strictEqual(offer.data.maxAmount, 54545);
-  assert.strictEqual(offer.data.surplus, 44545);
+  assert.strictEqual(offer.data.maxAmount, 50704);
+  assert.strictEqual(offer.data.surplus, 40704);
   assert.strictEqual(offer.data.rate, 12);
 });
 
@@ -118,7 +118,7 @@ check("مسار مدني كامل حتى العرض", () => {
   r = advanceDebtPurchaseFlow(r.draft, "10000");
   assert.ok(r.ok);
   assert.strictEqual(r.offer, "debt_purchase");
-  assert.strictEqual(r.data.surplus, 44545);
+  assert.strictEqual(r.data.surplus, 40704);
   assert.strictEqual(looksLikeDebtContinueReply("نعم"), "yes");
   const done = advanceDebtPurchaseFlow(r.draft, "نعم");
   assert.strictEqual(done.offer, "debt_purchase_accepted");
