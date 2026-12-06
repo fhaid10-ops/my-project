@@ -248,10 +248,13 @@ module.exports = {
     propertyComboAgentName: "أبو تركي",
     propertyComboAgentPhone: "0506279834",
     propertyComboContactFooter: "من طرف رائد الحربي",
-    /** إيقاف الخدمات / حلول تمويلية — المندوب عند رغبة العميل بالتواصل */
+    /** إيقاف الخدمات — المندوب عند رغبة العميل بالتواصل */
     serviceStopAgentName: "أبو تركي",
-    serviceStopAgentPhone: "0566817985",
+    serviceStopAgentPhone: "0506279834",
     serviceStopContactHint: "من طرف رائد الحربي",
+    /** حلول تمويلية — رقم مستقل عن إيقاف الخدمات */
+    financingSolutionsAgentName: "أبو تركي",
+    financingSolutionsAgentPhone: "0566817985",
   },
 
   // ---------------------------------------------------------------------------

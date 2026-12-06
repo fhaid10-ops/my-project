@@ -116,7 +116,7 @@ const stopAgentYes = advanceServiceStopFlow(
 );
 assert.ok(!stopAgentYes.silent);
 assert.match(stopAgentYes.reply, /أبو تركي/);
-assert.match(stopAgentYes.reply, /0566817985/);
+assert.match(stopAgentYes.reply, /0506279834/);
 assert.match(stopAgentYes.reply, /من طرف رائد الحربي/);
 
 const stopQualifyNo = advanceServiceStopFlow(stopStart.draft, "لا");
