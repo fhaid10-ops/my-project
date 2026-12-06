@@ -317,7 +317,9 @@ function packageAgentContactReply(kind) {
       CONFIG.financing?.propertyComboAgentName ||
       "أبو تركي";
   const phone = financing
-    ? CONFIG.financing?.financingSolutionsAgentPhone || "0566817985"
+    ? CONFIG.financing?.financingSolutionsAgentPhone ||
+      CONFIG.financing?.serviceStopAgentPhone ||
+      "0506279834"
     : CONFIG.financing?.serviceStopAgentPhone || "0506279834";
   const attribution =
     CONFIG.financing?.serviceStopContactHint ||

@@ -252,9 +252,9 @@ module.exports = {
     serviceStopAgentName: "أبو تركي",
     serviceStopAgentPhone: "0506279834",
     serviceStopContactHint: "من طرف رائد الحربي",
-    /** حلول تمويلية — رقم مستقل عن إيقاف الخدمات */
+    /** حلول تمويلية — نفس رقم إيقاف الخدمات */
     financingSolutionsAgentName: "أبو تركي",
-    financingSolutionsAgentPhone: "0566817985",
+    financingSolutionsAgentPhone: "0506279834",
   },
 
   // ---------------------------------------------------------------------------
