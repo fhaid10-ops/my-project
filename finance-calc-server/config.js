@@ -246,7 +246,7 @@ module.exports = {
     branchEmployeePhone: "0507009290",
     /** باقة عقاري + شخصي — عند قبول العرض والتواصل */
     propertyComboAgentName: "أبو تركي",
-    propertyComboAgentPhone: "0566817985",
+    propertyComboAgentPhone: "0506279834",
     propertyComboContactFooter: "من طرف رائد الحربي",
     /** إيقاف الخدمات / حلول تمويلية — المندوب عند رغبة العميل بالتواصل */
     serviceStopAgentName: "أبو تركي",

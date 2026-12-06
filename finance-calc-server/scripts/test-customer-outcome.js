@@ -86,7 +86,7 @@ assert.strictEqual(
 );
 const comboYes = replyPropertyComboDecision("yes");
 assert.match(comboYes.reply, /أبو تركي/);
-assert.match(comboYes.reply, /0566817985/);
+assert.match(comboYes.reply, /0506279834/);
 assert.match(comboYes.reply, /من طرف رائد الحربي/);
 
 assert.strictEqual(detectCustomerOutcome({ reply: "مرحبا" }), null);
