@@ -812,7 +812,7 @@ function replyPropertyComboDecision(choice) {
     const agentName =
       CONFIG.financing?.propertyComboAgentName || "أبو تركي";
     const agentPhone =
-      CONFIG.financing?.propertyComboAgentPhone || "0566817985";
+      CONFIG.financing?.propertyComboAgentPhone || "0506279834";
     const footer =
       CONFIG.financing?.propertyComboContactFooter ||
       "من طرف رائد الحربي";

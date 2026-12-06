@@ -307,15 +307,20 @@ ${fmt(combo.personalAmount || 600000)} ريال شخصي
 تبي ارسلك رقم المندوب؟`;
 }
 
-function packageAgentContactReply() {
-  const name =
-    CONFIG.financing?.serviceStopAgentName ||
-    CONFIG.financing?.propertyComboAgentName ||
-    "أبو تركي";
-  const phone =
-    CONFIG.financing?.serviceStopAgentPhone ||
-    CONFIG.financing?.propertyComboAgentPhone ||
-    "0566817985";
+function packageAgentContactReply(kind) {
+  const financing = kind === "financing_solutions";
+  const name = financing
+    ? CONFIG.financing?.financingSolutionsAgentName ||
+      CONFIG.financing?.serviceStopAgentName ||
+      "أبو تركي"
+    : CONFIG.financing?.serviceStopAgentName ||
+      CONFIG.financing?.propertyComboAgentName ||
+      "أبو تركي";
+  const phone = financing
+    ? CONFIG.financing?.financingSolutionsAgentPhone ||
+      CONFIG.financing?.serviceStopAgentPhone ||
+      "0506279834"
+    : CONFIG.financing?.serviceStopAgentPhone || "0506279834";
   const attribution =
     CONFIG.financing?.serviceStopContactHint ||
     CONFIG.financing?.propertyComboContactFooter ||
@@ -390,7 +395,7 @@ function advanceServiceStopFlow(draft, text, yesNoHint) {
         ok: true,
         flow: "main_menu",
         offer: v.accepted,
-        reply: packageAgentContactReply(),
+        reply: packageAgentContactReply(kind),
         clearDraft: true,
         draft: null,
       };
