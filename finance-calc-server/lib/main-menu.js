@@ -311,11 +311,11 @@ function packageAgentContactReply() {
   const name =
     CONFIG.financing?.serviceStopAgentName ||
     CONFIG.financing?.propertyComboAgentName ||
-    "أبو تركي";
+    "أبو بحر";
   const phone =
     CONFIG.financing?.serviceStopAgentPhone ||
     CONFIG.financing?.propertyComboAgentPhone ||
-    "0566817985";
+    "0541037992";
   const attribution =
     CONFIG.financing?.serviceStopContactHint ||
     CONFIG.financing?.propertyComboContactFooter ||
