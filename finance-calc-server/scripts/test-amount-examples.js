@@ -51,6 +51,14 @@ assert.strictEqual(privatePick.draft.step, "awaiting_amount_examples_pick");
 assert.ok(privatePick.interactive.body.includes("قطاع خاص"));
 assert.ok(privatePick.interactive.body.includes("15.50"));
 
+const govPick = handleAmountExamplesCivilianSubtype("قطاع حكومي");
+assert.ok(govPick.interactive.body.includes("قطاع حكومي"));
+assert.ok(govPick.interactive.body.includes("15.50"));
+
+const retiredPick = handleAmountExamplesSector("متقاعد");
+assert.ok(retiredPick.interactive.body.includes("متقاعد"));
+assert.ok(retiredPick.interactive.body.includes("15.50"));
+
 const picked = handleAmountExamplesPick(privatePick.draft, "ex_15000");
 assert.strictEqual(picked.draft.step, "awaiting_amount_examples_cta");
 assert.ok(picked.reply.includes("15,000"));

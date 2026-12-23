@@ -48,9 +48,9 @@ module.exports = {
   // ---------------------------------------------------------------------------
   jobCategories: {
     military: { label: "عسكري", interestRate: 18.5 }, // 18.50% — تمويل شخصي جديد
-    civilian: { label: "مدني", interestRate: 13 }, // 13% — حكومي
+    civilian: { label: "مدني", interestRate: 15.5 }, // 15.50% — حكومي
     private: { label: "قطاع خاص", interestRate: 15.5 }, // 15.50%
-    retired: { label: "متقاعد", interestRate: 13 }, // 13%
+    retired: { label: "متقاعد", interestRate: 15.5 }, // 15.50%
   },
 
   // ---------------------------------------------------------------------------
@@ -214,7 +214,7 @@ module.exports = {
     /**
      * معادلة القسط (تمويل شخصي جديد — جميع القطاعات):
      * قسط = (المبلغ ÷ 60) + (المبلغ × نسبة الفائدة ÷ 12)
-     * أمثلة: 10,000 @ 13% → 275 | 150,000 @ 18.5% → 4,813
+     * أمثلة: 10,000 @ 15.5% → 296 | 150,000 @ 18.5% → 4,813
      */
     installmentFormula: "equalPrincipal",
     installmentFormulaByCategory: {
